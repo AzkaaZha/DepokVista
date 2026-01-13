@@ -1,0 +1,68 @@
+{
+  "name": "direktori-umkm-sekitarkampus",
+  "version": "1.0.0",
+  "description": "Direktori Digital Wisata Kota Depok - Web In Action 2025",
+  "private": true,
+  "homepage": "https://sadamdi.github.io/DepokVista",
+  "license": "MIT",
+  "author": "Tim SekitarKampus",
+  "contributors": [
+    {
+      "name": "Sulthan Adam Rahmadi",
+      "url": "https://github.com/Sadamdi"
+    },
+    {
+      "name": "Muhammad Alif Mujaddid",
+      "url": "https://github.com/addid-cloud"
+    },
+    {
+      "name": "Keyshayara Qanita Kamila"
+    }
+  ],
+  "dependencies": {
+    "framer-motion": "^11.5.0",
+    "fuse.js": "^7.0.0",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.445.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-leaflet": "^4.2.1",
+    "react-router-dom": "^6.26.0",
+    "react-scripts": "5.0.1",
+    "react-tsparticles": "^2.12.2",
+    "tsparticles": "^3.9.1",
+    "zustand": "^4.5.5"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "vercel-build": "react-scripts build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "gh-pages": "^6.1.1",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.13"
+  }
+}
